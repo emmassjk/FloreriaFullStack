@@ -1,9 +1,8 @@
 import { Navbar } from '../../componentes/Navbar/Navbar';
-import './Contacto.css'; // Import the CSS file
-import logo from '../../assets/img/logo.png'; // Import the logo
-
+import './Contacto.css'; 
+import logo from '../../assets/img/logo.png'; 
 export function Contacto() {
-    const whatsappNumber = '+56912345678'; // Invented Chilean number
+    const whatsappNumber = '+56912345678'; 
 
     return (
         <>

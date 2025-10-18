@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import './Home.css'; // You'll need to create this CSS file
+import './Home.css'; 
 import { Navbar } from '../../componentes/Navbar/Navbar';
 
 export function Home() {
@@ -14,7 +14,6 @@ export function Home() {
             }
             const data = await response.json();
 
-            // Normalize the 'activo' property
             const productosNormalizados = data.map(p => ({
                 ...p,
                 activo: p.activo === true || p.activo === 'true',
